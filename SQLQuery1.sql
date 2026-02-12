@@ -40,3 +40,8 @@ FOREIGN KEY (readerId) references Readers(Id)
 date
 )
 
+--dedodeddedodeddedodeddedodedededodede
+--DEDODED
+--DEDODED
+--DEDODED
+--DEDODED
